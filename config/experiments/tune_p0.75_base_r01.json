@@ -1,0 +1,14 @@
+{
+  "id": "tune_p0.75_base_r01",
+  "model": "f450_like_base",
+  "fault": "",
+  "mission": {},
+  "px4": {
+    "MPC_XY_P": 0.75
+  },
+  "task": "square",
+  "replicate": 1,
+  "seed": 101,
+  "seed_applied": false,
+  "scope": "ASSUMED F450-like SITL, not measured hardware"
+}

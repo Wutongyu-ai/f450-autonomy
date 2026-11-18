@@ -1,0 +1,8 @@
+{
+  "id": "low",
+  "model": "f450_like_v3_payload",
+  "task": "square",
+  "mission": {},
+  "fault": "",
+  "px4": {}
+}

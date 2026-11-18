@@ -1,0 +1,16 @@
+{
+  "project_version": "0.2.0",
+  "v2_validation": "reports/v2/release.json",
+  "v2_model_status": "F450-like ASSUMED_NOT_MEASURED; not calibrated hardware",
+  "checked_on": "2026-11-17",
+  "platform": "Ubuntu 22.04 amd64",
+  "ros": "Humble",
+  "gazebo": "Harmonic (gz-sim8)",
+  "validated_native": {"date":"2026-11-17","gazebo_sim_debian":"8.15.0-1~jammy","ros_humble_rclpy_debian":"3.3.22-1jammy.20261105.222008","full_manifest":"reports/native-versions/","model":"gz_x500","successful_scenarios":["nominal","enu_target","heartbeat_loss"]},
+  "base_image": "ros:humble-ros-base-jammy",
+  "native_rootfs": {"url": "https://cdimage.ubuntu.com/ubuntu-base/releases/22.04/release/ubuntu-base-22.04.5-base-amd64.tar.gz", "sha256": "242cd8898b33ea806ef5f13b1076ed7c76f9f989d18384452f7166692438ff1a", "wsl_distribution": "F450-SITL"},
+  "px4": {"repository": "https://github.com/PX4/PX4-Autopilot.git", "tag": "v1.16.2", "commit": "54f0455ffcd755534539a7cf33a09a20bf71d29d"},
+  "px4_msgs": {"repository": "https://github.com/PX4/px4_msgs.git", "branch": "release/1.16", "commit": "392e831c1f659429ca83902e66820d7094591410"},
+  "agent": {"repository": "https://github.com/eProsima/Micro-XRCE-DDS-Agent.git", "tag": "v2.4.3", "commit": "73622810d984349b80bbac0ef55fc0b694d62222", "build": "standalone, not within Humble colcon workspace"},
+  "reproducibility": "Source commits fixed. Base image tag, apt packages and transitive pip packages are not snapshot-pinned. Build records exact installed versions; bit-for-bit reproduction is not claimed."
+}

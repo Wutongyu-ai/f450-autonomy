@@ -1,0 +1,63 @@
+test_land_command_invalidates_failsafe_claim (test_acceptance.AcceptanceTests) ... ok
+test_missing_timesync_cannot_pass (test_acceptance.AcceptanceTests) ... ok
+test_real_board_and_blank_control (test_board_v3.PixelFixture) ... ok
+test_clock_backwards (test_core.MissionTests) ... ok
+test_closed_loop_scenarios (test_core.MissionTests) ... ok
+test_config_validation (test_core.MissionTests) ... ok
+test_coordinate_transform (test_core.MissionTests) ... ok
+test_dwell_resets_on_excursion (test_core.MissionTests) ... ok
+test_frame_reset (test_core.MissionTests) ... ok
+test_future_timestamp_rejected (test_core.MissionTests) ... ok
+test_landing_needs_fresh_disarmed_confirmation (test_core.MissionTests) ... ok
+test_landing_timeout_does_not_claim_success (test_core.MissionTests) ... ok
+test_mode_confirmation_before_arm (test_core.MissionTests) ... ok
+test_no_arming_without_telemetry (test_core.MissionTests) ... ok
+test_nonfinite_position (test_core.MissionTests) ... ok
+test_one_hz_land_detector_is_not_stale (test_core.MissionTests) ... ok
+test_prestream_before_mode (test_core.MissionTests) ... ok
+test_reject_start_when_armed (test_core.MissionTests) ... ok
+test_stage_timeout (test_core.MissionTests) ... ok
+test_stale_each_telemetry_channel (test_core.MissionTests) ... ok
+test_target_validation (test_core.MissionTests) ... ok
+test_total_timeout (test_core.MissionTests) ... ok
+test_heartbeat_gap_and_path (test_metrics.MetricsTests) ... ok
+test_no_data_is_not_success (test_metrics.MetricsTests) ... ok
+test_perpendicular_and_endpoint_distance (test_metrics.MetricsTests) ... ok
+test_bounds (test_v2.BatteryTests) ... ok
+test_charge_integration_and_sag (test_v2.BatteryTests) ... ok
+test_invalid_physical_parameters (test_v2.ModelTests) ... ok
+test_mass_conservation (test_v2.ModelTests) ... ok
+test_parallel_axis_and_offset (test_v2.ModelTests) ... ok
+test_parameter_search_boundaries (test_v2.ModelTests) ... ok
+test_rotor_layout_and_allocation_frames (test_v2.ModelTests) ... ok
+test_voltage_squared_thrust_limit (test_v2.ModelTests) ... ok
+test_confirmation_loss_reacquisition (test_v2.VisionTests) ... ok
+test_filter_configuration_rejects_invalid_thresholds (test_v2.VisionTests) ... ok
+test_frame_timestamp_confidence_rejection (test_v2.VisionTests) ... ok
+test_gateway_watchdog (test_v2.VisionTests) ... ok
+test_malformed_input_and_backward_clock (test_v2.VisionTests) ... ok
+test_new_track_requires_confirmation (test_v2.VisionTests) ... ok
+test_replay_jump_and_explicit_loss (test_v2.VisionTests) ... ok
+test_expected_abort_is_safe_test_success (test_v2_acceptance.EvidenceTests) ... ok
+test_external_land_cannot_mask_native_protection (test_v2_acceptance.EvidenceTests) ... ok
+test_fake_square_rejected (test_v2_acceptance.EvidenceTests) ... ok
+test_no_log_not_success (test_v2_acceptance.EvidenceTests) ... ok
+test_unsupported_gps_not_pass (test_v2_acceptance.EvidenceTests) ... ok
+
+----------------------------------------------------------------------
+Ran 45 tests in 0.214s
+
+OK
+
+{
+  "executed_at_utc": "2026-11-18T01:05:11.587964+00:00",
+  "optimization_level": 0,
+  "wsl_distribution": "F450-SITL",
+  "python": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
+  "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+  "tests": 45,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "success": true
+}

@@ -1,0 +1,12 @@
+{
+  "id": "battery_low_r01",
+  "model": "f450_like_base",
+  "fault": "battery_low",
+  "mission": {},
+  "px4": {},
+  "task": "square",
+  "replicate": 1,
+  "seed": 101,
+  "seed_applied": false,
+  "scope": "ASSUMED F450-like SITL, not measured hardware"
+}

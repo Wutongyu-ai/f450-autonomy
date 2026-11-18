@@ -1,0 +1,14 @@
+{
+  "id": "mode_reject_r01",
+  "model": "f450_like_base",
+  "fault": "mode_reject",
+  "mission": {
+    "stage_timeout_s": 10.0
+  },
+  "px4": {},
+  "task": "square",
+  "replicate": 1,
+  "seed": 101,
+  "seed_applied": false,
+  "scope": "ASSUMED F450-like SITL, not measured hardware"
+}

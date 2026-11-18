@@ -1,0 +1,212 @@
+{
+  "base": {
+    "total_mass_kg": 1.4,
+    "body_mass_kg": 1.3359999999999999,
+    "body_cg_flu_m": [
+      0.0,
+      0.0,
+      -0.005239520958083832
+    ],
+    "body_inertia_tensor_kgm2": [
+      [
+        0.01814332335329341,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.018453323353293413,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.03238
+      ]
+    ],
+    "maximum_rotor_speed_rad_s": 1000.0,
+    "static_max_total_thrust_N": 34.19432,
+    "static_thrust_weight_ratio": 2.4906073211253883,
+    "hover_rotor_speed_rad_s": 633.646980698163
+  },
+  "payload": {
+    "total_mass_kg": 1.65,
+    "body_mass_kg": 1.5859999999999999,
+    "body_cg_flu_m": [
+      0.0,
+      0.0,
+      0.005044136191677176
+    ],
+    "body_inertia_tensor_kgm2": [
+      [
+        0.019039646910466577,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.01934964691046658,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.03238
+      ]
+    ],
+    "maximum_rotor_speed_rad_s": 1000.0,
+    "static_max_total_thrust_N": 34.19432,
+    "static_thrust_weight_ratio": 2.1132425755003292,
+    "hover_rotor_speed_rad_s": 687.900023178219
+  },
+  "heavy": {
+    "total_mass_kg": 1.65,
+    "body_mass_kg": 1.5859999999999999,
+    "body_cg_flu_m": [
+      0.0,
+      0.0,
+      -0.004413619167717528
+    ],
+    "body_inertia_tensor_kgm2": [
+      [
+        0.018149104665825973,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.018459104665825975,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.03238
+      ]
+    ],
+    "maximum_rotor_speed_rad_s": 1000.0,
+    "static_max_total_thrust_N": 34.19432,
+    "static_thrust_weight_ratio": 2.1132425755003292,
+    "hover_rotor_speed_rad_s": 687.900023178219
+  },
+  "inertia": {
+    "total_mass_kg": 1.4,
+    "body_mass_kg": 1.3359999999999999,
+    "body_cg_flu_m": [
+      0.0,
+      0.0,
+      -0.005239520958083832
+    ],
+    "body_inertia_tensor_kgm2": [
+      [
+        0.025400652694610774,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.025834652694610775,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.045332
+      ]
+    ],
+    "maximum_rotor_speed_rad_s": 1000.0,
+    "static_max_total_thrust_N": 34.19432,
+    "static_thrust_weight_ratio": 2.4906073211253883,
+    "hover_rotor_speed_rad_s": 633.646980698163
+  },
+  "cg": {
+    "total_mass_kg": 1.5999999999999999,
+    "body_mass_kg": 1.5359999999999998,
+    "body_cg_flu_m": [
+      0.005208333333333334,
+      0.002604166666666667,
+      0.0032552083333333343
+    ],
+    "body_inertia_tensor_kgm2": [
+      [
+        0.01895330729166667,
+        -0.00013916666666666667,
+        -0.0004539583333333333
+      ],
+      [
+        -0.00013916666666666667,
+        0.019472057291666667,
+        -0.00022697916666666664
+      ],
+      [
+        -0.0004539583333333333,
+        -0.00022697916666666664,
+        0.03272791666666667
+      ]
+    ],
+    "maximum_rotor_speed_rad_s": 1000.0,
+    "static_max_total_thrust_N": 34.19432,
+    "static_thrust_weight_ratio": 2.1792814059847143,
+    "hover_rotor_speed_rad_s": 677.3971159817962
+  },
+  "esc_slow": {
+    "total_mass_kg": 1.4,
+    "body_mass_kg": 1.3359999999999999,
+    "body_cg_flu_m": [
+      0.0,
+      0.0,
+      -0.005239520958083832
+    ],
+    "body_inertia_tensor_kgm2": [
+      [
+        0.01814332335329341,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.018453323353293413,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.03238
+      ]
+    ],
+    "maximum_rotor_speed_rad_s": 1000.0,
+    "static_max_total_thrust_N": 34.19432,
+    "static_thrust_weight_ratio": 2.4906073211253883,
+    "hover_rotor_speed_rad_s": 633.646980698163
+  },
+  "voltage_low": {
+    "total_mass_kg": 1.4,
+    "body_mass_kg": 1.3359999999999999,
+    "body_cg_flu_m": [
+      0.0,
+      0.0,
+      -0.005239520958083832
+    ],
+    "body_inertia_tensor_kgm2": [
+      [
+        0.01814332335329341,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.018453323353293413,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.03238
+      ]
+    ],
+    "maximum_rotor_speed_rad_s": 810.8108108108107,
+    "static_max_total_thrust_N": 22.479830533235933,
+    "static_thrust_weight_ratio": 1.637360547124068,
+    "hover_rotor_speed_rad_s": 633.646980698163
+  }
+}

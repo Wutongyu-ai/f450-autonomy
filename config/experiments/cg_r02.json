@@ -1,0 +1,12 @@
+{
+  "id": "cg_r02",
+  "model": "f450_like_cg",
+  "fault": "",
+  "mission": {},
+  "px4": {},
+  "task": "square",
+  "replicate": 2,
+  "seed": 102,
+  "seed_applied": false,
+  "scope": "ASSUMED F450-like SITL, not measured hardware"
+}

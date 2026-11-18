@@ -1,0 +1,18 @@
+f450_mission:
+  ros__parameters:
+    altitude: 3.0
+    side: 4.0
+    tolerance: 0.3
+    hover_s: 3.0
+    dwell_s: 0.5
+    prestream_s: 2.0
+    stale_s: 0.75
+    land_stale_s: 2.5
+    stage_timeout_s: 45.0
+    startup_timeout_s: 60.0
+    landing_timeout_s: 40.0
+    total_timeout_s: 240.0
+    radius: 15.0
+    max_altitude: 8.0
+    target_max_age_s: 1.0
+    visit_target: false

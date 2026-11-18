@@ -1,0 +1,16 @@
+{
+  "id": "altitude_2_speed_2_r02",
+  "model": "f450_like_base",
+  "fault": "",
+  "mission": {
+    "altitude": 2.0
+  },
+  "px4": {
+    "MPC_XY_VEL_MAX": 2.0
+  },
+  "task": "square",
+  "replicate": 2,
+  "seed": 102,
+  "seed_applied": false,
+  "scope": "ASSUMED F450-like SITL, not measured hardware"
+}

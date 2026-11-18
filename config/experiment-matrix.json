@@ -1,0 +1,710 @@
+[
+  {
+    "id": "nominal_r01",
+    "model": "f450_like_base",
+    "fault": "",
+    "mission": {},
+    "px4": {},
+    "task": "square",
+    "replicate": 1,
+    "seed": 101,
+    "seed_applied": false,
+    "scope": "ASSUMED F450-like SITL, not measured hardware"
+  },
+  {
+    "id": "nominal_r02",
+    "model": "f450_like_base",
+    "fault": "",
+    "mission": {},
+    "px4": {},
+    "task": "square",
+    "replicate": 2,
+    "seed": 102,
+    "seed_applied": false,
+    "scope": "ASSUMED F450-like SITL, not measured hardware"
+  },
+  {
+    "id": "nominal_r03",
+    "model": "f450_like_base",
+    "fault": "",
+    "mission": {},
+    "px4": {},
+    "task": "square",
+    "replicate": 3,
+    "seed": 103,
+    "seed_applied": false,
+    "scope": "ASSUMED F450-like SITL, not measured hardware"
+  },
+  {
+    "id": "takeoff_r01",
+    "model": "f450_like_base",
+    "fault": "",
+    "mission": {},
+    "px4": {},
+    "task": "takeoff",
+    "replicate": 1,
+    "seed": 101,
+    "seed_applied": false,
+    "scope": "ASSUMED F450-like SITL, not measured hardware"
+  },
+  {
+    "id": "takeoff_r02",
+    "model": "f450_like_base",
+    "fault": "",
+    "mission": {},
+    "px4": {},
+    "task": "takeoff",
+    "replicate": 2,
+    "seed": 102,
+    "seed_applied": false,
+    "scope": "ASSUMED F450-like SITL, not measured hardware"
+  },
+  {
+    "id": "payload_r01",
+    "model": "f450_like_payload",
+    "fault": "",
+    "mission": {},
+    "px4": {},
+    "task": "square",
+    "replicate": 1,
+    "seed": 101,
+    "seed_applied": false,
+    "scope": "ASSUMED F450-like SITL, not measured hardware"
+  },
+  {
+    "id": "payload_r02",
+    "model": "f450_like_payload",
+    "fault": "",
+    "mission": {},
+    "px4": {},
+    "task": "square",
+    "replicate": 2,
+    "seed": 102,
+    "seed_applied": false,
+    "scope": "ASSUMED F450-like SITL, not measured hardware"
+  },
+  {
+    "id": "heavy_r01",
+    "model": "f450_like_heavy",
+    "fault": "",
+    "mission": {},
+    "px4": {},
+    "task": "square",
+    "replicate": 1,
+    "seed": 101,
+    "seed_applied": false,
+    "scope": "ASSUMED F450-like SITL, not measured hardware"
+  },
+  {
+    "id": "heavy_r02",
+    "model": "f450_like_heavy",
+    "fault": "",
+    "mission": {},
+    "px4": {},
+    "task": "square",
+    "replicate": 2,
+    "seed": 102,
+    "seed_applied": false,
+    "scope": "ASSUMED F450-like SITL, not measured hardware"
+  },
+  {
+    "id": "inertia_r01",
+    "model": "f450_like_inertia",
+    "fault": "",
+    "mission": {},
+    "px4": {},
+    "task": "square",
+    "replicate": 1,
+    "seed": 101,
+    "seed_applied": false,
+    "scope": "ASSUMED F450-like SITL, not measured hardware"
+  },
+  {
+    "id": "inertia_r02",
+    "model": "f450_like_inertia",
+    "fault": "",
+    "mission": {},
+    "px4": {},
+    "task": "square",
+    "replicate": 2,
+    "seed": 102,
+    "seed_applied": false,
+    "scope": "ASSUMED F450-like SITL, not measured hardware"
+  },
+  {
+    "id": "cg_r01",
+    "model": "f450_like_cg",
+    "fault": "",
+    "mission": {},
+    "px4": {},
+    "task": "square",
+    "replicate": 1,
+    "seed": 101,
+    "seed_applied": false,
+    "scope": "ASSUMED F450-like SITL, not measured hardware"
+  },
+  {
+    "id": "cg_r02",
+    "model": "f450_like_cg",
+    "fault": "",
+    "mission": {},
+    "px4": {},
+    "task": "square",
+    "replicate": 2,
+    "seed": 102,
+    "seed_applied": false,
+    "scope": "ASSUMED F450-like SITL, not measured hardware"
+  },
+  {
+    "id": "esc_slow_r01",
+    "model": "f450_like_esc_slow",
+    "fault": "",
+    "mission": {},
+    "px4": {},
+    "task": "square",
+    "replicate": 1,
+    "seed": 101,
+    "seed_applied": false,
+    "scope": "ASSUMED F450-like SITL, not measured hardware"
+  },
+  {
+    "id": "esc_slow_r02",
+    "model": "f450_like_esc_slow",
+    "fault": "",
+    "mission": {},
+    "px4": {},
+    "task": "square",
+    "replicate": 2,
+    "seed": 102,
+    "seed_applied": false,
+    "scope": "ASSUMED F450-like SITL, not measured hardware"
+  },
+  {
+    "id": "voltage_low_r01",
+    "model": "f450_like_voltage_low",
+    "fault": "",
+    "mission": {},
+    "px4": {},
+    "task": "square",
+    "replicate": 1,
+    "seed": 101,
+    "seed_applied": false,
+    "scope": "ASSUMED F450-like SITL, not measured hardware"
+  },
+  {
+    "id": "voltage_low_r02",
+    "model": "f450_like_voltage_low",
+    "fault": "",
+    "mission": {},
+    "px4": {},
+    "task": "square",
+    "replicate": 2,
+    "seed": 102,
+    "seed_applied": false,
+    "scope": "ASSUMED F450-like SITL, not measured hardware"
+  },
+  {
+    "id": "altitude_5_speed_1_r01",
+    "model": "f450_like_base",
+    "fault": "",
+    "mission": {
+      "altitude": 5.0
+    },
+    "px4": {
+      "MPC_XY_VEL_MAX": 1.0
+    },
+    "task": "square",
+    "replicate": 1,
+    "seed": 101,
+    "seed_applied": false,
+    "scope": "ASSUMED F450-like SITL, not measured hardware"
+  },
+  {
+    "id": "altitude_5_speed_1_r02",
+    "model": "f450_like_base",
+    "fault": "",
+    "mission": {
+      "altitude": 5.0
+    },
+    "px4": {
+      "MPC_XY_VEL_MAX": 1.0
+    },
+    "task": "square",
+    "replicate": 2,
+    "seed": 102,
+    "seed_applied": false,
+    "scope": "ASSUMED F450-like SITL, not measured hardware"
+  },
+  {
+    "id": "altitude_2_speed_2_r01",
+    "model": "f450_like_base",
+    "fault": "",
+    "mission": {
+      "altitude": 2.0
+    },
+    "px4": {
+      "MPC_XY_VEL_MAX": 2.0
+    },
+    "task": "square",
+    "replicate": 1,
+    "seed": 101,
+    "seed_applied": false,
+    "scope": "ASSUMED F450-like SITL, not measured hardware"
+  },
+  {
+    "id": "altitude_2_speed_2_r02",
+    "model": "f450_like_base",
+    "fault": "",
+    "mission": {
+      "altitude": 2.0
+    },
+    "px4": {
+      "MPC_XY_VEL_MAX": 2.0
+    },
+    "task": "square",
+    "replicate": 2,
+    "seed": 102,
+    "seed_applied": false,
+    "scope": "ASSUMED F450-like SITL, not measured hardware"
+  },
+  {
+    "id": "vision_target_r01",
+    "model": "f450_like_base",
+    "fault": "",
+    "mission": {
+      "visit_target": true
+    },
+    "px4": {},
+    "task": "square",
+    "replicate": 1,
+    "seed": 101,
+    "seed_applied": false,
+    "scope": "ASSUMED F450-like SITL, not measured hardware"
+  },
+  {
+    "id": "vision_target_r02",
+    "model": "f450_like_base",
+    "fault": "",
+    "mission": {
+      "visit_target": true
+    },
+    "px4": {},
+    "task": "square",
+    "replicate": 2,
+    "seed": 102,
+    "seed_applied": false,
+    "scope": "ASSUMED F450-like SITL, not measured hardware"
+  },
+  {
+    "id": "gateway_exit_r01",
+    "model": "f450_like_base",
+    "fault": "gateway_exit",
+    "mission": {
+      "visit_target": true
+    },
+    "px4": {},
+    "task": "square",
+    "replicate": 1,
+    "seed": 101,
+    "seed_applied": false,
+    "scope": "ASSUMED F450-like SITL, not measured hardware"
+  },
+  {
+    "id": "disturbance_r01",
+    "model": "f450_like_base",
+    "fault": "disturbance",
+    "mission": {},
+    "px4": {},
+    "task": "square",
+    "replicate": 1,
+    "seed": 101,
+    "seed_applied": false,
+    "scope": "ASSUMED F450-like SITL, not measured hardware"
+  },
+  {
+    "id": "disturbance_r02",
+    "model": "f450_like_base",
+    "fault": "disturbance",
+    "mission": {},
+    "px4": {},
+    "task": "square",
+    "replicate": 2,
+    "seed": 102,
+    "seed_applied": false,
+    "scope": "ASSUMED F450-like SITL, not measured hardware"
+  },
+  {
+    "id": "telemetry_delay_r01",
+    "model": "f450_like_base",
+    "fault": "telemetry_delay",
+    "mission": {},
+    "px4": {},
+    "task": "square",
+    "replicate": 1,
+    "seed": 101,
+    "seed_applied": false,
+    "scope": "ASSUMED F450-like SITL, not measured hardware"
+  },
+  {
+    "id": "telemetry_loss_r01",
+    "model": "f450_like_base",
+    "fault": "telemetry_loss",
+    "mission": {},
+    "px4": {},
+    "task": "square",
+    "replicate": 1,
+    "seed": 101,
+    "seed_applied": false,
+    "scope": "ASSUMED F450-like SITL, not measured hardware"
+  },
+  {
+    "id": "position_invalid_r01",
+    "model": "f450_like_base",
+    "fault": "position_invalid",
+    "mission": {},
+    "px4": {},
+    "task": "square",
+    "replicate": 1,
+    "seed": 101,
+    "seed_applied": false,
+    "scope": "ASSUMED F450-like SITL, not measured hardware"
+  },
+  {
+    "id": "estimator_reset_r01",
+    "model": "f450_like_base",
+    "fault": "estimator_reset",
+    "mission": {},
+    "px4": {},
+    "task": "square",
+    "replicate": 1,
+    "seed": 101,
+    "seed_applied": false,
+    "scope": "ASSUMED F450-like SITL, not measured hardware"
+  },
+  {
+    "id": "cancel_r01",
+    "model": "f450_like_base",
+    "fault": "cancel",
+    "mission": {},
+    "px4": {},
+    "task": "square",
+    "replicate": 1,
+    "seed": 101,
+    "seed_applied": false,
+    "scope": "ASSUMED F450-like SITL, not measured hardware"
+  },
+  {
+    "id": "route_breach_r01",
+    "model": "f450_like_base",
+    "fault": "route_breach",
+    "mission": {},
+    "px4": {},
+    "task": "square",
+    "replicate": 1,
+    "seed": 101,
+    "seed_applied": false,
+    "scope": "ASSUMED F450-like SITL, not measured hardware"
+  },
+  {
+    "id": "return_telemetry_loss_r01",
+    "model": "f450_like_base",
+    "fault": "return_telemetry_loss",
+    "mission": {
+      "visit_target": true
+    },
+    "px4": {},
+    "task": "square",
+    "replicate": 1,
+    "seed": 101,
+    "seed_applied": false,
+    "scope": "ASSUMED F450-like SITL, not measured hardware"
+  },
+  {
+    "id": "land_command_drop_r01",
+    "model": "f450_like_base",
+    "fault": "land_command_drop",
+    "mission": {},
+    "px4": {},
+    "task": "square",
+    "replicate": 1,
+    "seed": 101,
+    "seed_applied": false,
+    "scope": "ASSUMED F450-like SITL, not measured hardware"
+  },
+  {
+    "id": "battery_low_r01",
+    "model": "f450_like_base",
+    "fault": "battery_low",
+    "mission": {},
+    "px4": {},
+    "task": "square",
+    "replicate": 1,
+    "seed": 101,
+    "seed_applied": false,
+    "scope": "ASSUMED F450-like SITL, not measured hardware"
+  },
+  {
+    "id": "mode_reject_r01",
+    "model": "f450_like_base",
+    "fault": "mode_reject",
+    "mission": {
+      "stage_timeout_s": 10.0
+    },
+    "px4": {},
+    "task": "square",
+    "replicate": 1,
+    "seed": 101,
+    "seed_applied": false,
+    "scope": "ASSUMED F450-like SITL, not measured hardware"
+  },
+  {
+    "id": "coordinate_error_r01",
+    "model": "f450_like_base",
+    "fault": "coordinate_error",
+    "mission": {
+      "visit_target": true
+    },
+    "px4": {},
+    "task": "square",
+    "replicate": 1,
+    "seed": 101,
+    "seed_applied": false,
+    "scope": "ASSUMED F450-like SITL, not measured hardware"
+  },
+  {
+    "id": "target_jump_r01",
+    "model": "f450_like_base",
+    "fault": "target_jump",
+    "mission": {
+      "visit_target": true
+    },
+    "px4": {},
+    "task": "square",
+    "replicate": 1,
+    "seed": 101,
+    "seed_applied": false,
+    "scope": "ASSUMED F450-like SITL, not measured hardware"
+  },
+  {
+    "id": "vision_loss_r01",
+    "model": "f450_like_base",
+    "fault": "vision_loss",
+    "mission": {
+      "visit_target": true
+    },
+    "px4": {},
+    "task": "square",
+    "replicate": 1,
+    "seed": 101,
+    "seed_applied": false,
+    "scope": "ASSUMED F450-like SITL, not measured hardware"
+  },
+  {
+    "id": "gps_loss_r01",
+    "model": "f450_like_base",
+    "fault": "gps_loss",
+    "mission": {},
+    "px4": {},
+    "task": "square",
+    "replicate": 1,
+    "seed": 101,
+    "seed_applied": false,
+    "scope": "ASSUMED F450-like SITL, not measured hardware"
+  },
+  {
+    "id": "heartbeat_burst_r01",
+    "model": "f450_like_base",
+    "fault": "heartbeat_burst",
+    "mission": {},
+    "px4": {},
+    "task": "square",
+    "replicate": 1,
+    "seed": 101,
+    "seed_applied": false,
+    "scope": "ASSUMED F450-like SITL, not measured hardware"
+  },
+  {
+    "id": "heartbeat_loss_r01",
+    "model": "f450_like_base",
+    "fault": "heartbeat_loss",
+    "mission": {},
+    "px4": {},
+    "task": "square",
+    "replicate": 1,
+    "seed": 101,
+    "seed_applied": false,
+    "scope": "ASSUMED F450-like SITL, not measured hardware"
+  },
+  {
+    "id": "heartbeat_loss_r02",
+    "model": "f450_like_base",
+    "fault": "heartbeat_loss",
+    "mission": {},
+    "px4": {},
+    "task": "square",
+    "replicate": 2,
+    "seed": 102,
+    "seed_applied": false,
+    "scope": "ASSUMED F450-like SITL, not measured hardware"
+  },
+  {
+    "id": "agent_restart_r01",
+    "model": "f450_like_base",
+    "fault": "agent_restart",
+    "mission": {},
+    "px4": {},
+    "task": "square",
+    "replicate": 1,
+    "seed": 101,
+    "seed_applied": false,
+    "scope": "ASSUMED F450-like SITL, not measured hardware"
+  },
+  {
+    "id": "agent_restart_r02",
+    "model": "f450_like_base",
+    "fault": "agent_restart",
+    "mission": {},
+    "px4": {},
+    "task": "square",
+    "replicate": 2,
+    "seed": 102,
+    "seed_applied": false,
+    "scope": "ASSUMED F450-like SITL, not measured hardware"
+  },
+  {
+    "id": "node_exit_r01",
+    "model": "f450_like_base",
+    "fault": "node_exit",
+    "mission": {},
+    "px4": {},
+    "task": "square",
+    "replicate": 1,
+    "seed": 101,
+    "seed_applied": false,
+    "scope": "ASSUMED F450-like SITL, not measured hardware"
+  },
+  {
+    "id": "node_exit_r02",
+    "model": "f450_like_base",
+    "fault": "node_exit",
+    "mission": {},
+    "px4": {},
+    "task": "square",
+    "replicate": 2,
+    "seed": 102,
+    "seed_applied": false,
+    "scope": "ASSUMED F450-like SITL, not measured hardware"
+  },
+  {
+    "id": "tune_p0.75_base_r01",
+    "model": "f450_like_base",
+    "fault": "",
+    "mission": {},
+    "px4": {
+      "MPC_XY_P": 0.75
+    },
+    "task": "square",
+    "replicate": 1,
+    "seed": 101,
+    "seed_applied": false,
+    "scope": "ASSUMED F450-like SITL, not measured hardware"
+  },
+  {
+    "id": "tune_p0.75_base_r02",
+    "model": "f450_like_base",
+    "fault": "",
+    "mission": {},
+    "px4": {
+      "MPC_XY_P": 0.75
+    },
+    "task": "square",
+    "replicate": 2,
+    "seed": 102,
+    "seed_applied": false,
+    "scope": "ASSUMED F450-like SITL, not measured hardware"
+  },
+  {
+    "id": "tune_p0.75_payload_r01",
+    "model": "f450_like_payload",
+    "fault": "",
+    "mission": {},
+    "px4": {
+      "MPC_XY_P": 0.75
+    },
+    "task": "square",
+    "replicate": 1,
+    "seed": 101,
+    "seed_applied": false,
+    "scope": "ASSUMED F450-like SITL, not measured hardware"
+  },
+  {
+    "id": "tune_p0.75_payload_r02",
+    "model": "f450_like_payload",
+    "fault": "",
+    "mission": {},
+    "px4": {
+      "MPC_XY_P": 0.75
+    },
+    "task": "square",
+    "replicate": 2,
+    "seed": 102,
+    "seed_applied": false,
+    "scope": "ASSUMED F450-like SITL, not measured hardware"
+  },
+  {
+    "id": "tune_p1.15_base_r01",
+    "model": "f450_like_base",
+    "fault": "",
+    "mission": {},
+    "px4": {
+      "MPC_XY_P": 1.15
+    },
+    "task": "square",
+    "replicate": 1,
+    "seed": 101,
+    "seed_applied": false,
+    "scope": "ASSUMED F450-like SITL, not measured hardware"
+  },
+  {
+    "id": "tune_p1.15_base_r02",
+    "model": "f450_like_base",
+    "fault": "",
+    "mission": {},
+    "px4": {
+      "MPC_XY_P": 1.15
+    },
+    "task": "square",
+    "replicate": 2,
+    "seed": 102,
+    "seed_applied": false,
+    "scope": "ASSUMED F450-like SITL, not measured hardware"
+  },
+  {
+    "id": "tune_p1.15_payload_r01",
+    "model": "f450_like_payload",
+    "fault": "",
+    "mission": {},
+    "px4": {
+      "MPC_XY_P": 1.15
+    },
+    "task": "square",
+    "replicate": 1,
+    "seed": 101,
+    "seed_applied": false,
+    "scope": "ASSUMED F450-like SITL, not measured hardware"
+  },
+  {
+    "id": "tune_p1.15_payload_r02",
+    "model": "f450_like_payload",
+    "fault": "",
+    "mission": {},
+    "px4": {
+      "MPC_XY_P": 1.15
+    },
+    "task": "square",
+    "replicate": 2,
+    "seed": 102,
+    "seed_applied": false,
+    "scope": "ASSUMED F450-like SITL, not measured hardware"
+  }
+]

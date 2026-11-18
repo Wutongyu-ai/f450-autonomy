@@ -1,0 +1,91 @@
+{
+  "model": "f450_like_base",
+  "assumptions": {
+    "status": "ASSUMED_NOT_MEASURED",
+    "diagonal_motor_distance_m": 0.45,
+    "dry_mass_kg_including_rotors": 1.05,
+    "battery_mass_kg": 0.35,
+    "payload_mass_kg": 0.0,
+    "battery_position_flu_m": [
+      0,
+      0,
+      -0.02
+    ],
+    "payload_position_flu_m": [
+      0,
+      0,
+      0.06
+    ],
+    "dry_body_inertia_kgm2": [
+      0.018,
+      0.018,
+      0.032
+    ],
+    "inertia_scale": 1.0,
+    "rotor_mass_kg": 0.016,
+    "propeller_radius_m": 0.127,
+    "thrust_coefficient_N_per_rad_s_squared": 8.54858e-06,
+    "torque_thrust_ratio_m": 0.016,
+    "max_rotor_speed_rad_s_at_nominal_voltage": 1000.0,
+    "esc_time_constant_up_s": 0.025,
+    "esc_time_constant_down_s": 0.05,
+    "nominal_voltage_V": 14.8,
+    "supply_voltage_V": 14.8,
+    "battery_capacity_Ah": 4.0,
+    "battery_internal_resistance_ohm": 0.06,
+    "assumed_ranges": {
+      "total_mass_kg": [
+        1.2,
+        2.0
+      ],
+      "payload_mass_kg": [
+        0,
+        0.4
+      ],
+      "inertia_scale": [
+        0.7,
+        1.5
+      ],
+      "supply_voltage_V": [
+        12.0,
+        16.8
+      ],
+      "esc_time_constant_up_s": [
+        0.0125,
+        0.08
+      ]
+    },
+    "note": "All numerical values are engineering hypotheses, not measured F450 hardware. Motor coefficient is an inherited simulation hypothesis. FLU body, Gazebo ENU world, PX4 FRD/NED."
+  },
+  "derived": {
+    "total_mass_kg": 1.4,
+    "body_mass_kg": 1.3359999999999999,
+    "body_cg_flu_m": [
+      0.0,
+      0.0,
+      -0.005239520958083832
+    ],
+    "body_inertia_tensor_kgm2": [
+      [
+        0.01814332335329341,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.018453323353293413,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.03238
+      ]
+    ],
+    "maximum_rotor_speed_rad_s": 1000.0,
+    "static_max_total_thrust_N": 34.19432,
+    "static_thrust_weight_ratio": 2.4906073211253883,
+    "hover_rotor_speed_rad_s": 633.646980698163
+  },
+  "sdf_sha256": "a9d144c0112213b5999044e6c190d5dc74b9b17cb2decdbf6dc9c08c8c986a12"
+}

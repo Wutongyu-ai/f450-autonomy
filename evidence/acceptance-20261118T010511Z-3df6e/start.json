@@ -1,0 +1,11 @@
+{
+  "freeze_sha256": "bf6b3cfa3f5fec09299a8c7536167f55049470b77e270d7ba256fd99164d5925",
+  "cases": [
+    "image",
+    "origin",
+    "image",
+    "low",
+    "soak",
+    "soak"
+  ]
+}

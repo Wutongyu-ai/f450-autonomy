@@ -1,0 +1,14 @@
+{
+  "id": "target_jump_r01",
+  "model": "f450_like_base",
+  "fault": "target_jump",
+  "mission": {
+    "visit_target": true
+  },
+  "px4": {},
+  "task": "square",
+  "replicate": 1,
+  "seed": 101,
+  "seed_applied": false,
+  "scope": "ASSUMED F450-like SITL, not measured hardware"
+}

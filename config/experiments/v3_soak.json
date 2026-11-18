@@ -1,0 +1,12 @@
+{
+  "id": "soak",
+  "model": "f450_like_v3_base",
+  "task": "square",
+  "mission": {
+    "hover_s": 150.0,
+    "stage_timeout_s": 190.0,
+    "total_timeout_s": 230.0
+  },
+  "fault": "",
+  "px4": {}
+}

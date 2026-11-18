@@ -1,0 +1,8 @@
+{
+  "id": "origin",
+  "model": "f450_like_v3_base",
+  "task": "square",
+  "mission": {},
+  "fault": "origin_shift",
+  "px4": {}
+}

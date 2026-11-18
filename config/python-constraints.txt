@@ -1,0 +1,3 @@
+# Explicit baseline for Humble/Python 3.10 and PX4 v1.16 generators.
+numpy==1.26.4
+empy==3.3.4

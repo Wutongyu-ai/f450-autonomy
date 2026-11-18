@@ -1,0 +1,10 @@
+{
+  "id": "image",
+  "model": "f450_like_v3_base",
+  "task": "square",
+  "mission": {
+    "visit_target": true
+  },
+  "fault": "",
+  "px4": {}
+}

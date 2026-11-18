@@ -1,0 +1,18 @@
+services:
+  sitl:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    image: f450-autonomy:0.1.0
+    network_mode: none
+    init: true
+    shm_size: 1gb
+    environment:
+      F450_SIMULATION_ONLY: "1"
+      ROS_DOMAIN_ID: "45"
+      ROS_LOCALHOST_ONLY: "1"
+      HEADLESS: "1"
+      LIBGL_ALWAYS_SOFTWARE: "1"
+    volumes:
+      - ./reports/sitl:/results
+    # No host network, serial devices, USB mappings or privileged mode.

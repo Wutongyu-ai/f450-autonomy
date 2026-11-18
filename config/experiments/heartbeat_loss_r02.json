@@ -1,0 +1,12 @@
+{
+  "id": "heartbeat_loss_r02",
+  "model": "f450_like_base",
+  "fault": "heartbeat_loss",
+  "mission": {},
+  "px4": {},
+  "task": "square",
+  "replicate": 2,
+  "seed": 102,
+  "seed_applied": false,
+  "scope": "ASSUMED F450-like SITL, not measured hardware"
+}

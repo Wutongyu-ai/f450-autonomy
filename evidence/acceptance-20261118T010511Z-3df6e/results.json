@@ -1,0 +1,207 @@
+[
+  {
+    "checks": {
+      "parameters": true,
+      "safe_flight": true,
+      "dds": true,
+      "command_clock": true,
+      "coupled": true,
+      "completed": true,
+      "square": true,
+      "path": true,
+      "pixels": true,
+      "accepted_goal": true,
+      "arrived": true
+    },
+    "pass": true,
+    "state": "DONE",
+    "reason": "",
+    "failsafe": false,
+    "armed_s": 43.104,
+    "path": {
+      "count": 1020,
+      "rmse_m": 0.1272925328278981,
+      "max_m": 0.21009497717451006
+    },
+    "heartbeat_gap_s": 0.05029000700000097,
+    "timesync_samples": 45,
+    "min_pack_V": 14.3401,
+    "peak_A": 10.928,
+    "final_soc": 0.479612,
+    "run": "20261118T010512Z-image-120",
+    "case": "image",
+    "exit_code": 0,
+    "rss_peak_mib": 374.26171875,
+    "residual_pids": []
+  },
+  {
+    "checks": {
+      "parameters": true,
+      "safe_flight": true,
+      "dds": true,
+      "command_clock": true,
+      "coupled": true,
+      "native_jump": true,
+      "abort": true
+    },
+    "pass": true,
+    "state": "FAILED",
+    "reason": "PX4 local origin changed",
+    "failsafe": false,
+    "armed_s": 20.04,
+    "path": null,
+    "heartbeat_gap_s": 0.05287108800001761,
+    "timesync_samples": 23,
+    "min_pack_V": 14.3539,
+    "peak_A": 10.7044,
+    "final_soc": 0.492249,
+    "origin_changes": [
+      {
+        "before_deg": 47.39797111736701,
+        "after_deg": 47.398,
+        "delta_xy_m": [
+          -3.211524724960327,
+          0.2689371407032013
+        ],
+        "xy_reset_counter": [
+          4,
+          5
+        ]
+      }
+    ],
+    "run": "20261118T010620Z-origin-1027",
+    "case": "origin",
+    "exit_code": 2,
+    "rss_peak_mib": 320.953125,
+    "residual_pids": []
+  },
+  {
+    "checks": {
+      "parameters": true,
+      "safe_flight": true,
+      "dds": true,
+      "command_clock": true,
+      "coupled": true,
+      "completed": true,
+      "square": true,
+      "path": true,
+      "pixels": true,
+      "accepted_goal": true,
+      "arrived": true
+    },
+    "pass": true,
+    "state": "DONE",
+    "reason": "",
+    "failsafe": false,
+    "armed_s": 43.224,
+    "path": {
+      "count": 1011,
+      "rmse_m": 0.1486430057133262,
+      "max_m": 0.234551301178787
+    },
+    "heartbeat_gap_s": 0.050761919000024136,
+    "timesync_samples": 46,
+    "min_pack_V": 14.363,
+    "peak_A": 10.5542,
+    "final_soc": 0.479549,
+    "run": "20261118T010705Z-image-1913",
+    "case": "image",
+    "exit_code": 0,
+    "rss_peak_mib": 373.0703125,
+    "residual_pids": []
+  },
+  {
+    "checks": {
+      "parameters": true,
+      "safe_flight": true,
+      "dds": true,
+      "command_clock": true,
+      "coupled": true,
+      "low_land": true
+    },
+    "pass": true,
+    "state": "FAILED",
+    "reason": "coupled pack low SOC",
+    "failsafe": false,
+    "armed_s": 22.704,
+    "path": null,
+    "heartbeat_gap_s": 0.050399235999975645,
+    "timesync_samples": 25,
+    "min_pack_V": 12.8272,
+    "peak_A": 14.3753,
+    "final_soc": 0.0777007,
+    "run": "20261118T010813Z-low-2819",
+    "case": "low",
+    "exit_code": 2,
+    "rss_peak_mib": 320.44921875,
+    "residual_pids": []
+  },
+  {
+    "checks": {
+      "parameters": true,
+      "safe_flight": true,
+      "dds": true,
+      "command_clock": true,
+      "coupled": true,
+      "completed": true,
+      "square": true,
+      "path": true,
+      "duration": true
+    },
+    "pass": true,
+    "state": "DONE",
+    "reason": "",
+    "failsafe": false,
+    "armed_s": 185.892,
+    "path": {
+      "count": 791,
+      "rmse_m": 0.12546713066728374,
+      "max_m": 0.2008853735587146
+    },
+    "heartbeat_gap_s": 0.050501453000038055,
+    "timesync_samples": 187,
+    "min_pack_V": 14.0807,
+    "peak_A": 10.6621,
+    "final_soc": 0.400695,
+    "run": "20261118T010900Z-soak-3703",
+    "case": "soak",
+    "exit_code": 0,
+    "rss_peak_mib": 321.03125,
+    "residual_pids": [],
+    "hover_rss_delta_mib": 0.1015625
+  },
+  {
+    "checks": {
+      "parameters": true,
+      "safe_flight": true,
+      "dds": true,
+      "command_clock": true,
+      "coupled": true,
+      "completed": true,
+      "square": true,
+      "path": true,
+      "duration": true
+    },
+    "pass": true,
+    "state": "DONE",
+    "reason": "",
+    "failsafe": false,
+    "armed_s": 185.628,
+    "path": {
+      "count": 791,
+      "rmse_m": 0.12799524393605718,
+      "max_m": 0.22567134028324776
+    },
+    "heartbeat_gap_s": 0.05101376300001448,
+    "timesync_samples": 187,
+    "min_pack_V": 14.0779,
+    "peak_A": 10.9823,
+    "final_soc": 0.400768,
+    "run": "20261118T011233Z-soak-4619",
+    "case": "soak",
+    "exit_code": 0,
+    "rss_peak_mib": 320.8125,
+    "residual_pids": [],
+    "hover_rss_delta_mib": 0.1328125
+  }
+]
